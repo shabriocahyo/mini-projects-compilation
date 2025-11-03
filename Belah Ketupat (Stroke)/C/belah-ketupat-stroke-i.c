@@ -1,6 +1,6 @@
 #include <stdio.h>
 int main(){
-    
+    // ini persegi
     int x;
     printf("Masukan Lebar Belah Ketupat: ");
     scanf("%x", &x);
